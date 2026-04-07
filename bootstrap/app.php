@@ -12,7 +12,13 @@ return Application::configure(basePath: dirname(__DIR__))
         health: '/up',
     )
     ->withMiddleware(function (Middleware $middleware) {
-        //
+        $middleware->web(append: [
+            // Add web middleware group with CSRF, sessions, etc.
+        ]);
+        
+        $middleware->validateCsrfTokens(except: [
+            // Add routes that should be excluded from CSRF verification
+        ]);
     })
     ->withExceptions(function (Exceptions $exceptions) {
         //

@@ -1,0 +1,15 @@
+.git
+.gitignore
+.vscode
+node_modules
+vendor
+storage/logs
+storage/framework/cache
+storage/framework/sessions
+storage/framework/views
+bootstrap/cache
+laravel-project.zip
+docker-compose*.yml
+Dockerfile.render
+render.yaml
+CHANGES.md
